@@ -9,7 +9,7 @@ Building AI-powered web applications using MERN, LangChain, and modern JavaScrip
 
 ## 🚀 About Me
 
-🎓 Final Year Information Technology Student
+🎓 Graduated Information Technology Student
 
 💻 Passionate about Full Stack Development & Generative AI
 
