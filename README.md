@@ -118,6 +118,7 @@ Features
 
 - Authentication
 - Image Sharing
+- Video Sharing
 - Real-time Messaging
 - Online Status
 - Responsive UI
@@ -128,15 +129,15 @@ Features
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Tyagi352&show_icons=true&theme=tokyonight"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Tyagi352&theme=tokyonight"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tyagi352&layout=compact&theme=tokyonight"/>
 
 </p>
 
@@ -147,10 +148,7 @@ Features
 📧 Email: arnavtyagi116@gmail.com
 
 💼 LinkedIn:
-https://linkedin.com/in/YOUR_LINK
-
-🌍 Portfolio:
-https://YOUR_PORTFOLIO
+https://www.linkedin.com/in/arnav-tyagi-70639a259/
 
 ---
 
